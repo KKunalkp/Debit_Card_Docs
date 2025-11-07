@@ -1,0 +1,108 @@
+
+====================Validate card API===================================
+
+
+2025-07-24 13:17:12.865 160023095 [XNIO-5 task-72] TRACE org.zalando.logbook.Logbook - {
+  "origin" : "remote",
+  "type" : "request",
+  "correlation" : "bed9889608023c04",
+  "protocol" : "HTTP/1.1",
+  "remote" : "10.224.2.8",
+  "method" : "POST",
+  "uri" : "https://10.132.90.135:5992/app/rest/v1.0/service/validatecard",
+  "headers" : {
+    "Accept" : [ "*/*" ],
+    "Authorization" : [ "XXX" ],
+    "content-length" : [ "333" ],
+    "Content-Type" : [ "application/json" ],
+    "host" : [ "10.132.90.135:5992" ],
+    "idempotency-key" : [ "1d980ce4-1009-473e-8bd7-0b53a95d6f15" ],
+    "reqId" : [ "2025072413171226375443" ],
+    "user-agent" : [ "ReactorNetty/1.2.7" ],
+    "X_Auth_token" : [ "eyJhbGciOiJIUzI1NiJ9.eyJhcHBJZCI6bnVsbCwidmVyc2lvbiI6IlYzIiwia2V5X2lkIjoiYm9tbGlmZXN0eWxlIiwidXNlcklkIjpudWxsLCJpbnN0aXR1dGlvbklkIjoiMSIsInBhc3N3b3JkIjpudWxsLCJncmFudF90eXBlIjpudWxsLCJ1c2VyRGV0YWlsc01hcCI6bnVsbCwi
+anRpIjpudWxsLCJpYXQiOjE3NTMzNDMyMzI3MzgsImlzcyI6bnVsbCwidXNlcl9pZCI6ImJvbWxpZmVzdHlsZSIsImlwX2FkZHJlc3MiOm51bGwsImdlb19sb2NhdGlvbiI6bnVsbCwibW1pZCI6bnVsbCwibWFwcGVkX3VzZXJfaWQiOm51bGwsImZ1bGxfbmFtZSI6bnVsbCwiZW5jcnlwdGlvbl9rZXkiOiJpVkhob
+2V0V1FFNzczcXJGTGZzZ2szbTdRSTR0NW96V3FUVVVMSlJ3Z2s2UllTeGpUaUNXQjJYSXY1NHZzS1p5VVQ1cHdwNE1XNkZiM1BSOXpMRWZkakdyRDZ5NFJNTkRQWHdjK1RXdWxXVndJZUtQNnNCY0EvVXdjeit3SStJMXdZVUFkbWR4Sy9BUUhyVTFxUXZVYlRiSGEzdm1IS29YdG5CSmNBdlhNNnFpWldtV25oUG82QW
+1PcmwxaHpUOVBpbytzL2EyWG95TU5KbjRTTFprNXU2WlRTek1mRDVBRDFtbTI3MHFUNXlPU3NJZ2xxSDNHd0YrMEN4L0xnRVlQa1dVSU5lWS9VMzBYR3hRWjZabFBqMWxoVlpKaWlMa2RhMks3V1M4aHB3RzZiR0ZpR3N4OXN1Rzh3Q0VheHNjazkySVdPdzFaNWgzVC9sNmw3U0swdFE9PSIsImNsaWVudF9pZCI6IjE
+ifQ.KLWvYWM6FmV-Y6ynnEloPpIomjyrpJS0YKmqY94ESuE" ]
+  },
+  "body" : {"****A07aV04txlNOWByrAT1cwQ==.zC+tKZoBVJSZ7Wrprvu1RA==","cardVerificationValue":"081","institutionId":"1","accNo":"muL86IdGn/Gm2RN77SvbhQ==.v4URIdT4sbrZV6/VzwXNHA==","channelId":"40","****Y4Pp3pWMQqId7SjdeqIzLfDvsou/pIE=.P2Eq
+oea717IXIHcS+iK9Bw==","expDate":"nkOgtFKSSr7D9803YGlh2A==.Q1ABbJzf/KQb3nTPLLSs6g=="}
+}
+2025-07-24 13:17:13.866 160024096 [XNIO-5 task-72] TRACE org.zalando.logbook.Logbook - {
+  "origin" : "local",
+  "type" : "response",
+  "correlation" : "bed9889608023c04",
+  "duration" : 1008,
+  "protocol" : "HTTP/1.1",
+  "status" : 200,
+  "headers" : {
+    "Cache-Control" : [ "no-cache, no-store, max-age=0, must-revalidate" ],
+    "Connection" : [ "keep-alive" ],
+    "Content-Type" : [ "application/json;charset=UTF-8" ],
+    "Date" : [ "Thu, 24 Jul 2025 07:47:13 GMT" ],
+    "Expires" : [ "0" ],
+    "Pragma" : [ "no-cache" ],
+    "Strict-Transport-Security" : [ "max-age=31536000 ; includeSubDomains" ],
+    "Transfer-Encoding" : [ "chunked" ],
+    "X-Application-Context" : [ "FIS-MAS-API:prod:1" ],
+    "X-Content-Type-Options" : [ "nosniff" ],
+    "X-Frame-Options" : [ "DENY" ],
+    "X-XSS-Protection" : [ "1; mode=block" ]
+  },
+  "body" : {"responseCode":"000","status":"Success"}
+
+
+=================================================card details request and response from UAT==================
+
+
+2025-07-24 10:56:15.520 151565750 [XNIO-5 task-8] TRACE org.zalando.logbook.Logbook - {
+  "origin" : "remote",
+  "type" : "request",
+  "correlation" : "bc3cca6b3b34cbb5",
+  "protocol" : "HTTP/1.1",
+  "remote" : "10.224.2.8",
+  "method" : "POST",
+  "uri" : "https://10.132.90.135:5992/app/rest/v4.0/service/carddetails",
+  "headers" : {
+    "Accept" : [ "*/*" ],
+    "Authorization" : [ "XXX" ],
+    "content-length" : [ "123" ],
+    "Content-Type" : [ "application/json" ],
+    "host" : [ "10.132.90.135:5992" ],
+    "idempotency-key" : [ "40a75026-fe02-412d-8e33-31c91fcf47c9" ],
+    "reqId" : [ "2025072410561590961288" ],
+    "user-agent" : [ "ReactorNetty/1.2.7" ],
+    "X_Auth_token" : [ "eyJhbGciOiJIUzI1NiJ9.eyJhcHBJZCI6bnVsbCwidmVyc2lvbiI6IlYzIiwia2V5X2lkIjoiYm9tbGlmZXN0eWxlIiwidXNlcklkIjpudWxsLCJpbnN0aXR1dGlvbklkIjoiMSIsInBhc3N3b3JkIjpudWxsLCJncmFudF90eXBlIjpudWxsLCJ1c2VyRGV0YWlsc01hcCI6bnVsbCwi
+anRpIjpudWxsLCJpYXQiOjE3NTMzMzQ3NzUzOTUsImlzcyI6bnVsbCwidXNlcl9pZCI6ImJvbWxpZmVzdHlsZSIsImlwX2FkZHJlc3MiOm51bGwsImdlb19sb2NhdGlvbiI6bnVsbCwibW1pZCI6bnVsbCwibWFwcGVkX3VzZXJfaWQiOm51bGwsImZ1bGxfbmFtZSI6bnVsbCwiZW5jcnlwdGlvbl9rZXkiOiJDd1R5b
+khxREs4SC9xck5lQUVGNGZ2WEpJQjVDN2oxWjlHemlnOTFiSWVxTEdVZTcvcHhJeGRKYlRYazZKemFoWFg0MUlSWkhwTjJqTGV5eW8zSmJ5WThuSjA0SVdsMmtSOWtLWW16Z2x1YzA0Nk1CbmY1WUhlM1RBR2RvN0NnWGo0cVpNSjhMMXdLakFzNytyV1BUWmhWWUhKVXU5ZjhUcHZTUEtpakkvQmlQSk9DQ2xtSE0vZk
+Q1QkVwcDN4dHdkWGtDUHYwZVJlRU1uUnQ4U0ZSQkx6NVg5K0pobThJcExDYnBLUmRoZ1pYTmUxUnZYZEQyNWtrNE5UTWlINXNjSThwTWQyYjI3RGFydFNnditiL1NaZlJUOXNyRU5jd0NXNUI4Y1hWYytMTjJTOWJ3Y2dGM3V6MS92SGZzNEFEcTdhVlplSEhrMXI5NllNVzhoL0Zkc1E9PSIsImNsaWVudF9pZCI6IjE
+ifQ.AfwX05ixlyJhBbTUPLl7xY9mI5px5sJIyHOCk_9jCJE" ]
+  },
+  "body" : {"institutionId":"1","channelId":"40","****NZOb+D7P/7dW1b/mIx+2RVzQ0aacRXs=.lic5+KP0QoAYLfpwhSr1oQ=="}
+}
+2025-07-24 10:56:15.621 151565851 [XNIO-5 task-8] TRACE org.zalando.logbook.Logbook - {
+  "origin" : "local",
+  "type" : "response",
+  "correlation" : "bc3cca6b3b34cbb5",
+  "duration" : 102,
+  "protocol" : "HTTP/1.1",
+  "status" : 200,
+  "headers" : {
+    "Cache-Control" : [ "no-cache, no-store, max-age=0, must-revalidate" ],
+    "Connection" : [ "keep-alive" ],
+    "Content-Type" : [ "application/json;charset=UTF-8" ],
+    "Date" : [ "Thu, 24 Jul 2025 05:26:15 GMT" ],
+    "Expires" : [ "0" ],
+    "Pragma" : [ "no-cache" ],
+    "Strict-Transport-Security" : [ "max-age=31536000 ; includeSubDomains" ],
+    "Transfer-Encoding" : [ "chunked" ],
+    "X-Application-Context" : [ "FIS-MAS-API:prod:1" ],
+    "X-Content-Type-Options" : [ "nosniff" ],
+    "X-Frame-Options" : [ "DENY" ],
+    "X-XSS-Protection" : [ "1; mode=block" ]
+  },
+  "body" : [{"customerId":"Cn4eBHhABs3JDh5Z4pnelQ==.9jh5UgJIY3iBMyvkzTl/BA==","****HQX6aYqasL+FC3v7IdP2MAMqMpCveYg=.CQNBc9YidJXv2lfyFbjJzg==","cardStatus":"50","cardExpiryDate":"31-MAR-30","cardProduct":"8457","domAtm":"Y","domPos":"Y","
+domEcom":"Y","domConless":"Y","intlAtm":"Y","intlPos":"Y","intlEcom":"Y","intlConless":"Y","linkedAccounts":[{"accountType":"04","accountNumber":"iQNAB3jMsH+YhCkNTT/XwbB/Fee+bkjvsgFnzhgX8smL7r+gsvpQ63YVUpZdgsbT.R6j69TWywTbmTWYm/VR0Hw==",
+"indicator":"PRIMARY"}],"linkedLimits":{"domAtmLimit":"10000","domPosLimit":"0","domEcomLimit":"0","domConlessLimit":"20000","intlAtmLimit":"5000","intlPosLimit":"5000","intlEcomLimit":"5000","intlConlessLimit":"5000"},"cardProductLimits
+":{}}]
+}
